@@ -1,0 +1,19 @@
+Title: Finance Compliance Training Policy
+Department: Finance
+Role: Finance Analyst, Finance Manager, Accounts Executive
+Policy ID: FIN-COMP-2026
+
+Mandatory Trainings for Finance Employees:
+1. Cybersecurity Awareness Course CYB-101
+2. Anti-Bribery and Corruption Training ABC-201
+3. Data Privacy and Confidentiality Course DPR-110
+4. Financial Controls and Audit Readiness Course FIN-310
+
+Completion Timeline:
+New finance employees must complete all mandatory trainings within 45 days of joining.
+
+Renewal:
+Cybersecurity and Data Privacy must be renewed every 12 months. Anti-Bribery must be renewed every 24 months.
+
+Escalation:
+If a learner misses the deadline, the LMS sends reminders to the learner, manager, and L&D admin.

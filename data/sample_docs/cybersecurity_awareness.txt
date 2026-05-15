@@ -1,0 +1,22 @@
+Title: Cybersecurity Awareness Course
+Department: All Employees
+Role: Employee, Manager, Contractor
+Course ID: CYB-101
+Duration: 2 hours
+Level: Beginner
+Mandatory: Yes for all employees
+
+Overview:
+This course teaches employees how to identify phishing emails, create strong passwords, use multi-factor authentication, report suspicious activity, and protect company data.
+
+Learning Objectives:
+1. Recognize phishing and social engineering attacks.
+2. Apply password and MFA best practices.
+3. Follow secure data handling rules.
+4. Report incidents to the IT Security Desk within 24 hours.
+
+Assessment:
+Learners must score at least 80% in the final quiz.
+
+Compliance Rule:
+All employees must complete this course within 30 days of joining and renew it every 12 months.

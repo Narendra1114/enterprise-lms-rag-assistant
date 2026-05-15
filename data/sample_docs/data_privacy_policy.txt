@@ -1,0 +1,16 @@
+Title: Data Privacy and Confidentiality Course
+Department: HR, Finance, Legal, Operations
+Role: Employee, Manager, Admin
+Course ID: DPR-110
+Duration: 3 hours
+Level: Beginner
+Mandatory: Yes for employees handling personal, payroll, client, or confidential data
+
+Key Rules:
+Employees must not download personal data to unmanaged devices. Confidential files must be stored only in approved systems. Personal data should be shared only with authorized users.
+
+Incident Reporting:
+Any suspected data breach must be reported immediately to the Data Protection Officer and IT Security Desk.
+
+Assessment:
+Learners must score 85% or above.

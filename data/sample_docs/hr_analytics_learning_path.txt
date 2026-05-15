@@ -1,0 +1,20 @@
+Title: HR Analytics Learning Path
+Department: Human Resources
+Role: HR Executive, HR Business Partner, HR Analyst
+Path ID: HR-ANALYTICS-PATH
+
+Goal:
+Help HR professionals become job-ready in people analytics, reporting, dashboarding, and workforce insights.
+
+Recommended Course Sequence:
+1. Excel for HR Reporting - Beginner - 3 hours
+2. SQL for Employee Data - Beginner to Intermediate - 5 hours
+3. Power BI for HR Dashboards - Intermediate - 6 hours
+4. Attrition Analytics with Python - Intermediate - 8 hours
+5. HR Analytics Capstone Project - Advanced - 10 hours
+
+Skills Covered:
+Data cleaning, HR metrics, attrition analysis, headcount dashboards, DEI dashboards, workforce forecasting, storytelling with data.
+
+Completion Criteria:
+Learners must complete all courses and submit the HR Analytics Capstone dashboard.
